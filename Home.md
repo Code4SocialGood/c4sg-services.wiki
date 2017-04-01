@@ -11,12 +11,6 @@ Coming soon ...
 
 [Development Guide](https://drive.google.com/open?id=16iqXZ9cVvce_21FLpU7KjXcpQmjnYrsJ9gHjNFnFQE4)
 
-[Frontend Development](https://drive.google.com/open?id=1QJqDgbX6Rb_h8wYF2lGPIgAx7leNmLV9Jh7TiFXohs8)
-
-[Backend Development](https://drive.google.com/open?id=19AJmGYzV2vlnCBBVnT7PPcRep4nRUaBsf5Fb8OtDpg0)
-
-[Database Development](https://drive.google.com/open?id=1gzvHLn-YpN7BhLPCoN_Lyp5DgnQt1_lCOo5DEpEAlBc)
-
 [Error Log](https://drive.google.com/open?id=1CZflfQ-z52RI-3DaSf9rXxnzdIzXMfvJZzx7hlN28wg)
 
 ## # Database
