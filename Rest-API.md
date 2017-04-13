@@ -1,0 +1,46 @@
+# project <br>
+GET /api/projects Find all projects <br>
+GET /api/projects/organizations/{id} Find projects by Organization ID <br>
+GET /api/projects/search Find project by name or keyWord <br>
+GET /api/projects/user Find projects by user (id) and project status (applied/bookmarked) <br>
+GET /api/projects/{id} Find project by ID <br>
+GET /api/projects/{id}/image Retrieves project image <br>
+POST /api/projects Add a new project <br>
+POST /api/projects/{id}/users/{userId} Create a relation between user and project <br>
+POST /api/projects/bookmark/projects/{projectId}/users/{userId} Create a bookmark for a project <br>
+POST /api/projects/{id}/image Add new image file for project <br>
+PUT /api/projects/{id} Update an existing project <br>
+DELETE /api/projects/{id} Deletes a project <br>
+
+# organization 
+GET /api/organizations Find all organizations <br>
+GET /api/organizations/{id} Find organization by ID <br>
+GET /api/organizations/search Find organization by keyWord <br>
+GET /api/organizations/user/{id} Find organizations by user id <br>
+GET /api/organizations/{id}/logo Retrieves organization logo <br>
+POST /api/organizations Create organization <br>
+POST /api/organizations/{id}/logo Upload Logo as Image File <br>
+PUT /api/organizations/{id} Update an existing organization <br>
+DELETE /api/organizations/{id} Deletes a organization <br>
+
+# user
+GET /api/users Find all users <br>
+GET /api/users/{id} Find user by ID <br>
+GET /api/users/active Find users, with status applied <br>
+GET /api/users/search Find a user by keyWord <br>
+GET /api/users/applicant/{id} Find applicants of a given project <br>
+GET /api/users/developers Find developers <br>
+GET /api/users/email/{email}/ Find user by email <br>
+GET /api/users/{id}/avatar Retrieves user avatar <br>
+GET /api/users/{id}/resume Retrieves user resume <br>
+POST /api/users/{id}/avatar Add new upload Avatar <br>
+POST /api/users Add a new user <br>
+PUT /api/users Update an existing user <br>
+POST /api/users/{id}/resume Add new upload resume <br>
+DELETE /api/users/{id} Delete a user <br>
+
+# skill
+GET /api/skills Get all skills <br>
+
+# slack
+GET /api/chat/isJoinedChat Find user by ID <br>
