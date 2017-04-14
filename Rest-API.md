@@ -2,7 +2,7 @@
 GET /api/projects Find all projects <br>
 GET /api/projects/organizations/{id} Find projects by Organization ID <br>
 GET /api/projects/search Find project by name or keyWord <br>
-GET /api/projects/user Find projects by user (id) and project status (applied/bookmarked) <br>
+&#x274C; GET /api/projects/user Find projects by user (id) and project status (applied/bookmarked) <br>
 GET /api/projects/{id} Find project by ID <br>
 GET /api/projects/{id}/image Retrieves project image <br>
 POST /api/projects Add a new project <br>
@@ -18,7 +18,7 @@ GET /api/organizations/{id} Find organization by ID <br>
 GET /api/organizations/search Find organization by keyWord <br>
 GET /api/organizations/user/{id} Find organizations by user id <br>
 GET /api/organizations/{id}/logo Retrieves organization logo <br>
-POST /api/organizations Create organization <br>
+&#x2705; POST /api/organizations Create organization <br>
 POST /api/organizations/{id}/logo Upload Logo as Image File <br>
 PUT /api/organizations/{id} Update an existing organization <br>
 DELETE /api/organizations/{id} Deletes a organization <br>
