@@ -29,15 +29,15 @@ GET /api/users/{id} Find user by ID <br>
 GET /api/users/active Find users, with status applied <br>
 GET /api/users/search Find a user by keyWord <br>
 GET /api/users/applicant/{id} Find applicants of a given project <br>
-&#x274C; GET /api/users/developers Find developers <br>
+&#x274C; GET /api/users/developers Find developers &#x1F41E WIP <br>
 GET /api/users/email/{email}/ Find user by email <br>
 GET /api/users/{id}/avatar Retrieves user avatar <br>
 GET /api/users/{id}/resume Retrieves user resume <br>
 POST /api/users/{id}/avatar Add new upload Avatar <br>
 POST /api/users Add a new user <br>
-PUT /api/users Update an existing user <br>
 POST /api/users/{id}/resume Add new upload resume <br>
-DELETE /api/users/{id} Delete a user <br>
+PUT /api/users Update an existing user <br>
+&#x274C; DELETE /api/users/{id} Delete a user TODO Soft Delete <br>
 
 # skill
 GET /api/skills Get all skills <br>
