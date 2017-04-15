@@ -1,3 +1,7 @@
+&#x2705; Pass Unit Test &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&#x274C; Fail Unit Test &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&#x1F41E; TODO  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 # project <br>
 GET /api/projects Find all projects <br>
 GET /api/projects/organizations/{id} Find projects by Organization ID <br>
