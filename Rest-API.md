@@ -2,7 +2,7 @@
 GET /api/projects Find all projects <br>
 GET /api/projects/organizations/{id} Find projects by Organization ID <br>
 GET /api/projects/search Find project by name or keyWord <br>
-&#x2705; GET /api/projects/user Find projects by user (id) and project status (applied/bookmarked) <br>
+&#x2705; GET /api/projects/user Find projects by user <br>
 GET /api/projects/{id} Find project by ID <br>
 GET /api/projects/{id}/image Retrieves project image <br>
 POST /api/projects Add a new project <br>
