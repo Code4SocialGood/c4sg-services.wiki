@@ -19,7 +19,7 @@ DELETE /api/projects/{id} Deletes a project &#x1F41E; soft delete <br>
 # organization 
 GET /api/organizations Find all organizations <br>
 GET /api/organizations/{id} Find organization by ID <br>
-GET /api/organizations/search Find organization by keyWord <br>
+&#x2705; GET /api/organizations/search Find organization by keyWord <br>
 GET /api/organizations/user/{id} Find organizations by user id <br>
 GET /api/organizations/{id}/logo Retrieves organization logo <br>
 &#x2705; POST /api/organizations Create organization <br>
