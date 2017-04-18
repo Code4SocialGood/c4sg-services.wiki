@@ -5,7 +5,7 @@
 # project <br>
 GET /api/projects Find all projects <br>
 GET /api/projects/organizations/{id} Find projects by Organization ID <br>
-GET /api/projects/search Find project by name or keyWord <br>
+&#x274C; GET /api/projects/search Find project by name or keyWord &#x1F41E; WIP <br>
 &#x2705; GET /api/projects/user Find projects by user <br>
 GET /api/projects/{id} Find project by ID <br>
 GET /api/projects/{id}/image Retrieves project image <br>
@@ -14,7 +14,7 @@ POST /api/projects/{id}/users/{userId} Create a relation between user and projec
 POST /api/projects/bookmark/projects/{projectId}/users/{userId} Create a bookmark for a project <br>
 POST /api/projects/{id}/image Add new image file for project <br>
 PUT /api/projects/{id} Update an existing project <br>
-DELETE /api/projects/{id} Deletes a project &#x1F41E; soft delete <br>
+&#x274C; DELETE /api/projects/{id} Deletes a project &#x1F41E; soft delete <br>
 
 # organization 
 GET /api/organizations Find all organizations <br>
@@ -25,13 +25,13 @@ GET /api/organizations/{id}/logo Retrieves organization logo <br>
 &#x2705; POST /api/organizations Create organization <br>
 POST /api/organizations/{id}/logo Upload Logo as Image File <br>
 PUT /api/organizations/{id} Update an existing organization <br>
-DELETE /api/organizations/{id} Deletes a organization &#x1F41E; soft delete <br>
+&#x274C; DELETE /api/organizations/{id} Deletes a organization &#x1F41E; soft delete <br>
 
 # user
 GET /api/users Find all users <br>
 GET /api/users/{id} Find user by ID <br>
 GET /api/users/active Find users, with status applied <br>
-GET /api/users/search Find a user by keyWord <br>
+&#x274C; GET /api/users/search Find a user by keyWord &#x1F41E; WIP <br>
 GET /api/users/applicant/{id} Find applicants of a given project <br>
 &#x274C; GET /api/users/developers Find developers &#x1F41E; WIP <br>
 GET /api/users/email/{email}/ Find user by email <br>
