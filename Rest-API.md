@@ -31,7 +31,7 @@ PUT /api/organizations/{id} Update an existing organization <br>
 GET /api/users Find all users <br>
 GET /api/users/{id} Find user by ID <br>
 GET /api/users/active Find users, with status applied <br>
-&#x274C; GET /api/users/search Find a user by keyWord &#x1F41E; WIP <br>
+&#x2705; GET /api/users/search Find a user by keyWord &#x1F41E; WIP <br>
 GET /api/users/applicant/{id} Find applicants of a given project <br>
 &#x274C; GET /api/users/developers Find developers &#x1F41E; WIP <br>
 GET /api/users/email/{email}/ Find user by email <br>
