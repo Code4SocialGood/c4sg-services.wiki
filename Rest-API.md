@@ -45,8 +45,8 @@ PUT /api/users Update an existing user <br>
 
 # skill
 GET /api/skills Get all skills <br>
-&#x274C; GET /api/skills/{userId} Get skills for a user &#x1F41E; to develop <br>
-&#x274C; GET /api/skills/{projectId} Get all skills for a project &#x1F41E; to develop <br>
+&#x2705; GET /api/skills/{userId} Get skills for a user <br>
+&#x2705; GET /api/skills/{projectId} Get all skills for a project <br>
 
 # slack
 GET /api/chat/isJoinedChat Find user by ID <br>
