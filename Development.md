@@ -1,4 +1,6 @@
 ### Development
-[Setup Document](https://drive.google.com/open?id=1CZflfQ-z52RI-3DaSf9rXxnzdIzXMfvJZzx7hlN28wg) <br>
-[Development Guide](https://drive.google.com/open?id=16iqXZ9cVvce_21FLpU7KjXcpQmjnYrsJ9gHjNFnFQE4) <br>
-[Error Log](https://drive.google.com/open?id=1CZflfQ-z52RI-3DaSf9rXxnzdIzXMfvJZzx7hlN28wg) <br>
+[Setup Document](https://drive.google.com/open?id=0B-ZVdTdfgx4IU0IwUlJGWlA4VWc) <br>
+[Frontend Development](https://drive.google.com/open?id=0B-ZVdTdfgx4IRjEyMEFRQkhqVTA) <br>
+[Backend Development](https://drive.google.com/open?id=0B-ZVdTdfgx4IWUNNUEtydHFpTW8) <br>
+[Database Development](https://drive.google.com/open?id=0B-ZVdTdfgx4Ib3BQUENtYXVycFU) <br>
+[Github](https://drive.google.com/open?id=0B-ZVdTdfgx4ILUpGaUs4S2NXMEk) <br>
