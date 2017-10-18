@@ -1,7 +1,7 @@
 # Test User Account
-### Email Login
-* Volunteer User: testvolunteeruser2@gmail.com / Opensource5social! <br>
-* Nonprofit User: testnonprofituser2@gmail.com / Opensource5social! <br>
+**Email Login**
+Volunteer User: testvolunteeruser2@gmail.com / Opensource5social! <br>
+Nonprofit User: testnonprofituser2@gmail.com / Opensource5social! <br>
 
 ### Google Login
 * Volunteer User: testvolunteeruser1@gmail.com / Opensource4social! <br>
