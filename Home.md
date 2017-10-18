@@ -5,21 +5,19 @@
 [Database Development](https://drive.google.com/open?id=0B-ZVdTdfgx4Ib3BQUENtYXVycFU) <br>
 [Github](https://drive.google.com/open?id=0B-ZVdTdfgx4ILUpGaUs4S2NXMEk) <br>
 
-# Test User Account
+# Testing
+### Test User Account
 **Email Login** <br>
-Volunteer User: testvolunteeruser2@gmail.com / Opensource5social! <br>
-Nonprofit User: testnonprofituser2@gmail.com / Opensource5social! <br>
+* Volunteer User: testvolunteeruser2@gmail.com / Opensource5social! <br>
+* Nonprofit User: testnonprofituser2@gmail.com / Opensource5social! <br>
 
-### Google Login
+**Google Login** <br>
 * Volunteer User: testvolunteeruser1@gmail.com / Opensource4social! <br>
 * Nonprofit User: testnonprofituser1@gmail.com / Opensource4social! <br>
 
-### Facebook Login
+**Facebook Login** <br>
 * TBD
 
-# DEV Server
-### Frontend
-http://dev.code4socialgood.org/
-
-### Backend
-http://dev-api.code4socialgood.org/swagger-ui.html
+### DEV Server
+Frontend: http://dev.code4socialgood.org/ <br>
+Backend: http://dev-api.code4socialgood.org/swagger-ui.html <br>
