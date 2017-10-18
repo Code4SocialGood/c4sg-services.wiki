@@ -7,15 +7,15 @@
 
 # Testing
 ### Test User Account
-**Email Login** <br>
+**_Email Login_** <br>
 * Volunteer User: testvolunteeruser2@gmail.com / Opensource5social! <br>
 * Nonprofit User: testnonprofituser2@gmail.com / Opensource5social! <br>
 
-**Google Login** <br>
+**_Google Login_** <br>
 * Volunteer User: testvolunteeruser1@gmail.com / Opensource4social! <br>
 * Nonprofit User: testnonprofituser1@gmail.com / Opensource4social! <br>
 
-**Facebook Login** <br>
+**_Facebook Login_** <br>
 * TBD
 
 ### DEV Server
