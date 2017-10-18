@@ -1,4 +1,4 @@
-_# Test User Account_
+# Test User Account
 ### Email Login
 Volunteer User: testvolunteeruser2@gmail.com / Opensource5social! <br>
 Nonprofit User: testnonprofituser2@gmail.com / Opensource5social! <br>
@@ -10,7 +10,7 @@ Nonprofit User: testnonprofituser2@gmail.com / Opensource5social! <br>
 ### Facebook Login
 * TBD
 
-_# DEV Server_
+# DEV Server
 ### Frontend
 http://dev.code4socialgood.org/
 
