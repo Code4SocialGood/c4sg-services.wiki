@@ -19,5 +19,5 @@
 * TBD
 
 ### DEV Server
-Frontend: http://dev.code4socialgood.org/ <br>
-Backend: http://dev-api.code4socialgood.org/swagger-ui.html <br>
+* Frontend: http://dev.code4socialgood.org/ <br>
+* Backend: http://dev-api.code4socialgood.org/swagger-ui.html <br>
