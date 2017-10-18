@@ -6,7 +6,7 @@
 [Github](https://drive.google.com/open?id=0B-ZVdTdfgx4ILUpGaUs4S2NXMEk) <br>
 
 # Test User Account
-### Email Login
+**Email Login** <br>
 Volunteer User: testvolunteeruser2@gmail.com / Opensource5social! <br>
 Nonprofit User: testnonprofituser2@gmail.com / Opensource5social! <br>
 
