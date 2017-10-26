@@ -1,9 +1,9 @@
 # Development
 [Setup Document](https://github.com/Code4SocialGood/c4sg-web/issues/1413) <br>
-[Frontend Development](https://drive.google.com/open?id=0B-ZVdTdfgx4IRjEyMEFRQkhqVTA) <br>
-[Backend Development](https://drive.google.com/open?id=0B-ZVdTdfgx4IWUNNUEtydHFpTW8) <br>
-[Database Development](https://drive.google.com/open?id=0B-ZVdTdfgx4Ib3BQUENtYXVycFU) <br>
-[Github](https://drive.google.com/open?id=0B-ZVdTdfgx4ILUpGaUs4S2NXMEk) <br>
+[Frontend Development](https://github.com/Code4SocialGood/c4sg-web/issues/1445) <br>
+[Backend Development](https://github.com/Code4SocialGood/c4sg-web/issues/1446) <br>
+[Database Development](https://github.com/Code4SocialGood/c4sg-web/issues/1447) <br>
+[Github](https://github.com/Code4SocialGood/c4sg-web/issues/1448) <br>
 
 # Testing
 ### Test User Account
