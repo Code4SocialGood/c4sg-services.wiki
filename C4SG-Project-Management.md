@@ -3,7 +3,7 @@ Posititon | Person | Slack | Github
 ---|---|---|---
 General manager | Jenny
 Marketing | Fatema |
-Process | Tord | [slack]https://code4socialgood.slack.com/messages/tord | [GitHub](https://github.com/SunyataZero)
+Process | Tord | [slack](https://code4socialgood.slack.com/messages/tord) | [GitHub](https://github.com/SunyataZero)
 Frontend team lead | ***Seeking***
 Backend team lead | ***Seeking***
 QA lead | Andrew
