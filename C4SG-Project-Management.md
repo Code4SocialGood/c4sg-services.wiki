@@ -2,7 +2,7 @@
 Posititon | Person | Slack | Github
 ---|---|---|---
 General manager | Jenny
-Marketing | 
+Marketing | Fatema |
 Process | Tord | | SunyataZero
 Frontend team lead | ***Seeking***
 Backend team lead | ***Seeking***
